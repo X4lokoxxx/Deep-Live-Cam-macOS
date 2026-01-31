@@ -1,0 +1,166 @@
+{
+  "report_metadata": {
+    "generated": "2024-12-19",
+    "repository": "Deep-Live-Cam-main",
+    "version": "2.0.1c",
+    "total_bugs": 15,
+    "critical": 3,
+    "high": 5,
+    "medium": 7,
+    "low": 0
+  },
+  "bugs": [
+    {
+      "id": "BUG-001",
+      "severity": "CRITICAL",
+      "category": "Security",
+      "file": "modules/utilities.py",
+      "line": 20,
+      "status": "FIXED",
+      "description": "SSL certificate verification disabled without user consent",
+      "fix": "Added environment variable requirement for opt-in"
+    },
+    {
+      "id": "BUG-002",
+      "severity": "HIGH",
+      "category": "Resource Management",
+      "file": "modules/capturer.py",
+      "line": "multiple",
+      "status": "FIXED",
+      "description": "VideoCapture objects not always released",
+      "fix": "Added try-finally blocks for proper cleanup"
+    },
+    {
+      "id": "BUG-003",
+      "severity": "CRITICAL",
+      "category": "Error Handling",
+      "file": "modules/processors/frame/core.py",
+      "line": "26,29",
+      "status": "FIXED",
+      "description": "sys.exit() called without cleanup",
+      "fix": "Replaced with proper exception handling"
+    },
+    {
+      "id": "BUG-004",
+      "severity": "HIGH",
+      "category": "Logic Error",
+      "file": "modules/utilities.py",
+      "line": 56,
+      "status": "FIXED",
+      "description": "Division by zero risk in FPS detection",
+      "fix": "Added zero-division check with fallback"
+    },
+    {
+      "id": "BUG-005",
+      "severity": "MEDIUM",
+      "category": "Code Quality",
+      "file": "tkinter_fix.py, modules/tkinter_fix.py",
+      "line": "N/A",
+      "status": "FIXED",
+      "description": "Duplicate file in root and modules directory",
+      "fix": "Removed duplicate, kept single source"
+    },
+    {
+      "id": "BUG-006",
+      "severity": "HIGH",
+      "category": "Logic Error",
+      "file": "modules/face_analyser.py",
+      "line": "84,158",
+      "status": "FIXED",
+      "description": "Array bounds issues in face processing",
+      "fix": "Added comprehensive bounds validation"
+    },
+    {
+      "id": "BUG-007",
+      "severity": "MEDIUM",
+      "category": "Logic Error",
+      "file": "Multiple",
+      "line": "Multiple",
+      "status": "FIXED",
+      "description": "Missing None checks before attribute access",
+      "fix": "Added None checks throughout codebase"
+    },
+    {
+      "id": "BUG-008",
+      "severity": "MEDIUM",
+      "category": "Code Quality",
+      "file": "Multiple",
+      "line": "Multiple",
+      "status": "FIXED",
+      "description": "Overly broad exception handling",
+      "fix": "Improved error handling with specific exceptions"
+    },
+    {
+      "id": "BUG-009",
+      "severity": "MEDIUM",
+      "category": "Memory Management",
+      "file": "modules/processors/frame/face_swapper.py",
+      "line": "Multiple",
+      "status": "FIXED",
+      "description": "Memory leak in face detection cache",
+      "fix": "Added cache size limits and cleanup"
+    },
+    {
+      "id": "BUG-010",
+      "severity": "HIGH",
+      "category": "Logic Error",
+      "file": "modules/capturer.py",
+      "line": 17,
+      "status": "FIXED",
+      "description": "Incorrect frame index calculation",
+      "fix": "Fixed negative index prevention"
+    },
+    {
+      "id": "BUG-011",
+      "severity": "MEDIUM",
+      "category": "Type Safety",
+      "file": "modules/processors/frame/face_swapper.py",
+      "line": 509,
+      "status": "FIXED",
+      "description": "Missing type validation in process_frame_v2",
+      "fix": "Fixed function call signature"
+    },
+    {
+      "id": "BUG-012",
+      "severity": "MEDIUM",
+      "category": "Security",
+      "file": "modules/utilities.py",
+      "line": 137,
+      "status": "FIXED",
+      "description": "Path injection risk in normalize_output_path",
+      "fix": "Added path sanitization"
+    },
+    {
+      "id": "BUG-013",
+      "severity": "CRITICAL",
+      "category": "Logic Error",
+      "file": "modules/processors/frame/face_masking.py",
+      "line": 48,
+      "status": "FIXED",
+      "description": "Undefined variable face_outline",
+      "fix": "Defined variable before use"
+    },
+    {
+      "id": "BUG-014",
+      "severity": "MEDIUM",
+      "category": "Logic Error",
+      "file": "modules/processors/frame/face_masking.py",
+      "line": "Multiple",
+      "status": "FIXED",
+      "description": "Missing attributes in globals.py",
+      "fix": "Added missing attributes with defaults"
+    },
+    {
+      "id": "BUG-015",
+      "severity": "HIGH",
+      "category": "Logic Error",
+      "file": "modules/processors/frame/face_masking.py",
+      "line": 23,
+      "status": "FIXED",
+      "description": "Division by zero in color transfer",
+      "fix": "Added epsilon check"
+    }
+  ]
+}
+
+

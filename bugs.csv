@@ -1,0 +1,16 @@
+ID,Severity,Category,File,Line,Status,Description
+BUG-001,CRITICAL,Security,modules/utilities.py,20,FIXED,SSL certificate verification disabled without user consent
+BUG-002,HIGH,Resource Management,modules/capturer.py,multiple,FIXED,VideoCapture objects not always released
+BUG-003,CRITICAL,Error Handling,modules/processors/frame/core.py,"26,29",FIXED,sys.exit() called without cleanup
+BUG-004,HIGH,Logic Error,modules/utilities.py,56,FIXED,Division by zero risk in FPS detection
+BUG-005,MEDIUM,Code Quality,"tkinter_fix.py, modules/tkinter_fix.py",N/A,FIXED,Duplicate file in root and modules directory
+BUG-006,HIGH,Logic Error,modules/face_analyser.py,"84,158",FIXED,Array bounds issues in face processing
+BUG-007,MEDIUM,Logic Error,Multiple,Multiple,FIXED,Missing None checks before attribute access
+BUG-008,MEDIUM,Code Quality,Multiple,Multiple,FIXED,Overly broad exception handling
+BUG-009,MEDIUM,Memory Management,modules/processors/frame/face_swapper.py,Multiple,FIXED,Memory leak in face detection cache
+BUG-010,HIGH,Logic Error,modules/capturer.py,17,FIXED,Incorrect frame index calculation
+BUG-011,MEDIUM,Type Safety,modules/processors/frame/face_swapper.py,509,FIXED,Missing type validation in process_frame_v2
+BUG-012,MEDIUM,Security,modules/utilities.py,137,FIXED,Path injection risk in normalize_output_path
+BUG-013,CRITICAL,Logic Error,modules/processors/frame/face_masking.py,48,FIXED,Undefined variable face_outline
+BUG-014,MEDIUM,Logic Error,modules/processors/frame/face_masking.py,Multiple,FIXED,Missing attributes in globals.py
+BUG-015,HIGH,Logic Error,modules/processors/frame/face_masking.py,23,FIXED,Division by zero in color transfer
